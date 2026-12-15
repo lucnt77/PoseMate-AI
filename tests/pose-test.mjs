@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+const {match,transform}=await import('data:text/javascript;base64,'+Buffer.from(await readFile(new URL('../pose-math.js',import.meta.url))).toString('base64'));
+const a=Array.from({length:33},(_,i)=>({x:i*3,y:i*5,visibility:1}));
+assert.equal(match([a],[a],400).score,100);
+assert.equal(match([a],[],400).valid,false);
+assert.equal(match([a],[a],0).valid,false);
+assert.equal(match([a],[a.map(p=>({...p,x:NaN}))],400).valid,false);
+assert.ok(match([a],[a.map(p=>({...p,x:p.x+40}))],400).score<100);
+assert.equal(match([a],[a.map(p=>({...p,visibility:.1}))],400).valid,false);
+assert.equal(transform([{x:.25,y:.5}],100,100,100,100,true)[0].x,75);
+console.log('7 pose math assertions passed');

@@ -8,3 +8,10 @@ Thay toàn bộ file trên GitHub Pages. HTTPS/localhost bắt buộc cho camera
 
 ## V3.1
 120 biến thể sơ đồ tạo dáng (6 kiểu tay × 5 kiểu chân × 4 biến thể), cộng 17 mẫu cũ. Tìm kiếm, lọc số người, phân trang 18 mẫu. Không phải 120 ảnh thật hoặc 120 tư thế độc lập. Giữ IndexedDB cũ. Chưa có thanh toán, tài khoản hoặc kiểm thử thiết bị.
+
+## V3.2 – Stability & Premium UI
+- 5 tab, camera tắt khi rời tab hoặc ẩn trang; phải bật lại thủ công.
+- 3 chế độ tốc độ AI; phân tích mắt mặc định tắt. Giữ IndexedDB và khóa yêu thích cũ.
+- Kiểm tra kích thước ảnh 20 MB; kiểm tra tọa độ hữu hạn và điểm phạt RMS.
+- Chạy `node tests/pose-test.mjs` để kiểm tra 7 điều kiện toán học.
+- Chưa kiểm thử camera, CDN, offline hoặc giao diện trên thiết bị thật. Không có thanh toán, tài khoản hoặc ảnh mẫu thương mại. Không thay thế kiểm thử Android/iOS trước phát hành.
