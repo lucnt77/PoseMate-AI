@@ -23,3 +23,6 @@ Thay toàn bộ file trên GitHub Pages. HTTPS/localhost bắt buộc cho camera
 - Solo: bật camera, chọn mẫu, nhấn Solo; tự chụp một ảnh theo ngưỡng. Flow: năm mẫu một người đầu tiên, tự chuyển sau khi chụp; tải từng ảnh trong danh sách. Dừng khi rời camera. Ảnh chuỗi chỉ tồn tại trong phiên.
 - Không có ảnh mẫu thương mại mới. Không thay đổi IndexedDB.
 - Kiểm thử: node tests/pose-test.mjs và node tests/intelligent-test.mjs. Chưa chạy camera, cảm biến, MediaPipe hay giao diện trên thiết bị thật.
+
+## V3.4
+See RELEASE_V34.md for implemented scope, limitations and beta checklist; CONTENT_REGISTER.csv is a 200-slot rights tracking plan, not a photo library.
