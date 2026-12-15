@@ -1,8 +1,4 @@
-# PoseMate V1.0
-MVP camera và mẫu khung xương, 4 mẫu đứng, tạo nét biên ảnh cá nhân (không tách nền), kéo/thu phóng/lật, lưới, chụp JPEG. Chưa có MediaPipe hay chấm điểm AI.
-## Triển khai
-Tạo repository GitHub public, upload toàn bộ file trong thư mục này vào root, Settings > Pages > Deploy from a branch > main / root > Save. Mở URL HTTPS được GitHub cung cấp trên điện thoại, cấp quyền camera. Có thể thêm vào màn hình chính qua menu trình duyệt nếu hỗ trợ.
-## Chạy local
-python -m http.server 8000 rồi mở http://localhost:8000 trên chính máy chạy server. HTTP qua IP LAN thường không có quyền camera.
-## Kiểm thử thủ công
-Bật camera, đổi camera, chọn từng mẫu, kéo, lật, đổi kích thước, tải ảnh, chụp và tải JPEG; kiểm tra ảnh không có overlay. Kiểm tra quyền bị từ chối. Chưa kiểm thử camera trên thiết bị thật.
+# PoseMate AI V2.0
+Deploy all files to GitHub Pages (main / root), or run `python -m http.server 8000` and open http://localhost:8000 on the same computer. Phone access requires HTTPS. Grant camera permission. AI loads MediaPipe 0.10.21 and public model assets from CDN/Google Storage; internet required for AI startup. No API key. Photos processed locally.
+
+9 built-in schematic poses, including 2 couple poses. Favorites persist locally for built-ins only. Upload an image to extract landmarks and silhouette using selfie segmentation; fallback is whole-image edge detection. Built-in outlines are schematic, not photographic silhouettes. Score is a heuristic screen-space landmark distance (not a calibrated AI probability), requires at least 10 visible joints per person. Arrows show largest deviations; couple matching is by horizontal order. Auto capture requires stable score for 1.2 seconds, cancels countdown if score drops, rearms after mismatch. Manual capture works without AI. Vietnamese speech depends on browser voices. Captures omit overlays. PWA caches local app shell only, not external models. No real-device/browser integration testing performed; CDN availability and model compatibility not verified in this environment.
