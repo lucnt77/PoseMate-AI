@@ -5,3 +5,6 @@ Deploy all files to GitHub Pages (main / root), or run `python -m http.server 80
 
 ## V3.0
 Thay toàn bộ file trên GitHub Pages. HTTPS/localhost bắt buộc cho camera. Thêm nhận diện cảnh gián tiếp bằng nhãn ImageNet, gợi ý căn khung, burst 5 ảnh xếp theo độ nét/ánh sáng, phát hiện dấu hiệu nhắm mắt, bộ sưu tập IndexedDB, nhóm 3–10 người, so sánh ảnh mẫu và nét hậu cảnh, cache tài nguyên AI. Các mẫu nhóm là sơ đồ, không phải ảnh thực. Chưa có thư viện 100 ảnh thật, ước lượng góc máy 3D hoặc hướng nhìn chính xác. Offline phụ thuộc cache, dung lượng và trình duyệt. Chưa kiểm thử camera hoặc tải mô hình thực tế. Dữ liệu cá nhân lưu cục bộ; xóa dữ liệu trình duyệt sẽ mất mẫu.
+
+## V3.1
+120 biến thể sơ đồ tạo dáng (6 kiểu tay × 5 kiểu chân × 4 biến thể), cộng 17 mẫu cũ. Tìm kiếm, lọc số người, phân trang 18 mẫu. Không phải 120 ảnh thật hoặc 120 tư thế độc lập. Giữ IndexedDB cũ. Chưa có thanh toán, tài khoản hoặc kiểm thử thiết bị.
